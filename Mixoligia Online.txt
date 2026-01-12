@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Coctelería y Mixología</title>
+    <style>
+        /* Estilos básicos */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #222;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #444;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #666;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+        /* Estilos para recetas */
+        .recipe {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .recipe h3 {
+            margin-top: 0;
+            color: #b22222;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        /* Estilos para técnicas */
+        .technique {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Formulario contacto */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 12px;
+            border: none;
+            background-color: #222;
+            color: #fff;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media(max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Coctelería y Mixología</h1>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#recetas">Recetas</a>
+    <a href="#tecnicas">Técnicas</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+    <h2>Bienvenidos a la magia de la coctelería</h2>
+    <p>Descubre las mejores recetas y técnicas para convertirte en un experto mixólogo. Desde clásicos hasta innovaciones, ¡todo en un solo lugar!</p>
+</section>
+
+<section id="recetas">
+    <h2>Recetas de Cócteles</h2>
+    
+    <div class="recipe">
+        <h3>Mojito</h3>
+        <p><strong>Ingredientes:</strong></p>
+        <ul>
+            <li>50 ml de ron blanco</li>
+            <li>1 lima (jugo)</li>
+            <li>2 cucharaditas de azúcar</li>
+            <li>Hojas de menta</li>
+            <li>Agua con gas</li>
+            <li>Hielo</li>
+        </ul>
+        <p><strong>Preparación:</strong></p>
+        <ol>
+            <li>En un vaso, machaca las hojas de menta con el azúcar y el jugo de lima.</li>
+            <li>Agrega hielo y el ron.</li>
+            <li>Completa con agua con gas y mezcla suavemente.</li>
+            <li>Decora con una ramita de menta.</li>
+        </ol>
+    </div>
+
+    <div class="recipe">
+        <h3>Piña Colada</h3>
+        <p><strong>Ingredientes:</strong></p>
+        <ul>
+            <li>60 ml de ron</li>
+            <li>90 ml de jugo de piña</li>
+            <li>30 ml de crema de coco</li>
+            <li>Hielo</li>
+        </ul>
+        <p><strong>Preparación:</strong></p>
+        <ol>
+            <li>Mezcla todos los ingredientes en una licuadora.</li>
+            <li>Licúa hasta obtener una mezcla cremosa y homogénea.</li>
+            <li>Sirve en un vaso alto y decora con una rodaja de piña.</li>
+        </ol>
+    </div>
+</section>
+
+<section id="tecnicas">
+    <h2>Técnicas de Mixología</h2>
+
+    <div class="technique">
+        <h3>Agitar</h3>
+        <p>Consiste en poner los ingredientes en una coctelera con hielo y mover enérgicamente para enfriar y mezclar bien los sabores.</p>
+    </div>
+
+    <div class="technique">
+        <h3>Batir</h3>
+        <p>Se usa para ingredientes como huevos o cremas, mezclando vigorosamente en un vaso o bol. Se usa una copa de coctel o vaso mezclador.</p>
+    </div>
+
+    <div class="technique">
+        <h3>Vertido en capas (Layering)</h3>
+        <p>Consiste en verter líquidos con diferentes densidades en capas para lograr efectos visuales atractivos.</p>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Tienes alguna consulta o quieres aprender más? Déjanos tus datos:</p>
+    <form id="contactForm">
+        <input type="text" id="nombre" placeholder="Nombre" required />
+        <input type="email" id="email" placeholder="Correo electrónico" required />
+        <textarea id="mensaje" rows="4" placeholder="Tu mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2024 Coctelería y Mixología. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+    // Función para manejar el envío del formulario
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Gracias por contactarnos, pronto te responderemos.');
+        // Aquí puedes agregar lógica para enviar datos a un servidor si deseas
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
